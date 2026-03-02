@@ -1,0 +1,330 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background-color: #222831;
+}
+
+.container {
+    max-width: 1248px;
+    margin: 0 auto;
+
+}
+
+.title {
+
+    color: #EEEEEE;
+    font-size: 64px;
+    font-weight: 700;
+}
+
+.title span {
+    color: #00ADB5;
+}
+
+/* ==========================header part start=========================== */
+header {
+    padding: 48px 0;
+    border: 1px solid rgba(238, 238, 238, .1);
+}
+header button{
+    display: none;
+}
+
+header nav .nav_wapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header nav .nav_wapper li {
+    display: inline-block;
+
+}
+
+header nav .nav_wapper li a {
+    color: #EEEEEE;
+    font-size: 18px;
+    font-size: 400;
+    text-decoration: none;
+    margin-left: 48px;
+}
+
+/* ====================================header part end================================== */
+/* =========================banner part start============================================ */
+#banner {
+    padding-top: 163px;
+    padding-bottom: 73px;
+}
+
+#banner .banner_wapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+}
+
+#banner .text_area {
+    display: flex;
+    align-items: center;
+    margin-top: 39px;
+    gap: 20px;
+}
+
+#banner .text_area img {
+    margin-top: 50px !important;
+}
+
+#banner .text_area h1 {
+    color: #FFFFFF;
+    font-size: 96px;
+    font-weight: 700;
+    line-height: 96px;
+    margin-bottom: 48px;
+}
+
+#banner .text_area h1 span {
+    color: #00ADB5;
+    font-size: 96px;
+    font-weight: 700;
+}
+
+#banner .text_area button {
+    border: none;
+    background-color: #00ADB5;
+    color: #EEEEEE;
+    padding: 10px 32px;
+    border-radius: 24px;
+    font-size: 18px;
+    font-weight: 700;
+    text-shadow: 0px 4px 4px rgba(0, 0, 0, .5)
+}
+
+#banner .text_area .downloadcv {
+    background-color: #393E46;
+    margin-left: 24px;
+}
+
+#banner .text_area .downloadcv i {
+    margin-left: 10px;
+}
+
+/* =========================banner part end============================================ */
+/* =========================about part start============================================ */
+#about {
+    padding-top: 130px;
+    padding-bottom: 69px;
+    border-bottom: 1px solid rgba(238, 238, 238, .1);
+    margin-bottom: 132px;
+}
+
+#about .about_wapper {
+    display: flex;
+    justify-content: space-around;
+
+}
+
+#about .text_area h2 {
+
+    color: #EEEEEE;
+    font-size: 64px;
+    font-weight: 700;
+}
+
+#about .text_area h2 span {
+    color: #00ADB5;
+}
+
+#about .text_area p {
+    color: rgba(238, 238, 238, .75);
+    font-size: 18px;
+    font-weight: 400;
+    max-width: 389px;
+}
+
+#about .text_area button {
+    color: #EEEEEE;
+    font-size: 18px;
+    font-family: 700;
+    border: none;
+    background-color: transparent;
+}
+
+#about .text_area .aboutshape1 {
+    margin-bottom: 74px;
+}
+
+#about .text_area .aboutshape3 {
+    margin-top: 65px;
+    margin-left: 161px;
+}
+
+/* =========================about part end============================================ */
+/* =========================work part start============================================ */
+#work {
+    background: url(../imges/work_banner.png) no-repeat center;
+    background-size: cover;
+    padding-top: 268px;
+    padding-bottom: 269px;
+}
+
+#work .navandtab {
+    margin-top: 16px;
+}
+
+#work .work_wapper {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 48px;
+}
+
+#work .navandtab button {
+    background-color: rgba(57, 62, 70, .5);
+    color: #EEEEEE;
+    font-size: 18px;
+    font-weight: 700;
+    border: none;
+    border-radius: 24px;
+    padding: 10px 32px;
+    margin-right: 16px;
+}
+
+#work .navandtab .active {
+    background-color: #00ADB5;
+}
+
+/* =========================work part end============================================ */
+/* =========================contact part start================================= */
+#contact{
+    padding: 258px 0;
+}
+#contact .contact_wapper {
+    display: flex;
+    gap: 29px;
+}
+
+#contact .contact-right form label {
+    font-size: 18px;
+    color: #EEEEEE;
+    font-weight: 700;
+    margin-bottom: 10px;
+    display: inline-block;
+}
+
+#contact .contact-right form .inputtext {
+    width: 288px;
+    padding: 16px 0px 16px 24px;
+    background-color: #393E46;
+    border: none;
+    border-radius: 16px;
+
+}
+
+#contact .contact-right form input::placeholder {
+    font-size: 18px;
+    font-family: 700;
+    color: #EEEEEE;
+}
+
+#contact .contact-right form textarea {
+    width: 600px;
+    height: 280px;
+    padding: 16px 0px 16px 24px;
+    background-color: #393E46;
+    border: none;
+    border-radius: 16px;
+
+}
+
+#contact .contact-right form textarea::placeholder {
+    font-size: 18px;
+    font-family: 700;
+    color: #EEEEEE;
+}
+
+#contact .contact-right form .inputbtn {
+    font-size: 18px;
+    font-family: 700;
+    color: #EEEEEE;
+    background-color: #00ADB5;
+    border: none;
+    padding: 10px 32px;
+    border-radius: 24px;
+    margin-top: 24px;
+    display: inline-block;
+}
+
+#contact .contact-right form .inputbtn input {
+    background-color: transparent;
+    border: none;
+    color: #EEEEEE;
+    font-size: 18px;
+    font-family: 700;
+    text-shadow: 0px 4px 4px rgba(0, 0, 0, .5)
+}
+#contact .contact-right form .inputbtn i{
+   margin-left: 10px;
+    
+}
+
+
+#contact .contact_title {
+    max-width: 600px;
+}
+
+/* =========================contact part end=================================== */
+/* =========================footer part start=================================== */
+#footer{
+    padding-top: 100px;
+    padding-bottom: 48px;
+    border-top: 1px solid  rgba(238, 238, 238, .1);
+}
+#footer .footer-wapper ul{
+display: flex;
+justify-content: center;
+margin-bottom: 48px;
+}
+#footer .footer-wapper ul li{
+    list-style: none;
+    font-size: 18px;
+    font-weight: 400;
+    color: #EEEEEE;
+    margin-left: 58px;
+   
+}
+#footer .footer-wapper ul li i{
+    margin-right: 10px;
+}
+#footer .footer-wapper-end ul{
+    display: flex;
+    justify-content: center;
+
+}
+#footer .footer-wapper-end ul li{
+    width: 48px;
+    height: 48px;
+    border: 1px solid transparent;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    color:#EEEEEE ;
+    margin-left: 72px ;
+    background-color: #393E46;
+}
+#footer .footer-wapper-end  p{
+    max-width: 289px;
+    margin-top: 92px;
+    margin-left: 959px;
+    color: #EEEEEE;
+    font-size: 18px;
+    font-weight: 400;
+}
+/* =========================footer part end=================================== */
